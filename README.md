@@ -4,7 +4,7 @@ A 2-minute animated basketball film about my friend Chonyi, made with AI and a l
 
 [![Moments from the film](images/preview.gif)](https://www.instagram.com/reel/DhhVnayJuay/)
 
-**[Watch it on Instagram](https://www.instagram.com/reel/DhhVnayJuay/)** or **[download the full film](https://github.com/tenzin3/chonyi-ai-short-film/releases)** (1080p, 1:59, 185 MB, with sound).
+**[Watch it on Instagram](https://www.instagram.com/reel/DhhVnayJuay/)** (1:59, with sound).
 
 ## The story
 
