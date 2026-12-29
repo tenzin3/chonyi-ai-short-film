@@ -2,9 +2,9 @@
 
 A 2-minute animated basketball film about my friend Chonyi, made with AI and a lot of editing. This repo has the film, every prompt I used, and the steps from the first idea to the finished 1080p version.
 
-[![Moments from the film](images/preview.gif)](https://github.com/tenzin3/chonyi-ai-short-film/releases/latest/download/chonyi-1080p-final.mp4)
+[![Moments from the film](images/preview.gif)](https://www.instagram.com/reel/DhhVnayJuay/)
 
-**[Download the full film](https://github.com/tenzin3/chonyi-ai-short-film/releases/latest/download/chonyi-1080p-final.mp4)** (1080p, 1:59, 185 MB, with sound) or **[watch it on Instagram](https://www.instagram.com/reel/DhhVnayJuay/)**.
+**[Watch it on Instagram](https://www.instagram.com/reel/DhhVnayJuay/)** or **[download the full film](https://github.com/tenzin3/chonyi-ai-short-film/releases)** (1080p, 1:59, 185 MB, with sound).
 
 ## The story
 
